@@ -1,0 +1,1 @@
+# awesome-handwriting-ocr-tools
